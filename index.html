@@ -82,12 +82,17 @@ button { font:600 1.1rem "Instrument Sans",system-ui,sans-serif; cursor:pointer;
   .pregunta,.final { padding-inline:max(5vw,calc(4vw + 230px)) }
   .pregunta h2 { font-size:min(4.4vw,10svh) } .final h2 { font-size:min(5vw,10svh) }
 }
+@media (min-aspect-ratio:1/1) and (max-width:1000px) {
+  .pregunta,.final { padding-right:3vw }
+  .corazon { width:min(48vw,56svh) } .final img { width:min(52vw,72svh) }
+  .respuestas { gap:.5rem } .respuestas button { padding:.6rem 1.3rem }
+}
 @media (max-aspect-ratio:1/1) {
   .mes,.pregunta,.final { padding-bottom:232px }
   .corazon { width:min(88vw,42svh) }
   #musica { left:50%; margin-left:-106px }
 }
-@media (min-aspect-ratio:1/1) and (max-height:500px) {
+@media (min-aspect-ratio:1/1) and (max-height:500px), (min-aspect-ratio:1/1) and (max-width:900px) {
   .mes { grid-template:"titulo foto" auto "texto foto" 1fr / 5fr 7fr; gap:.4rem 3vw; padding-top:1.1rem }
   .mes h2 { font-size:min(56vw/var(--l),17svh) }
   .textos p { font-size:1.15rem; max-width:26ch } .textos small { display:inline; margin-right:.5rem }
